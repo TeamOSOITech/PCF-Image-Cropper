@@ -1,0 +1,30 @@
+<manifest>
+  <control
+    namespace="Ali.PCF"
+    constructor="ImageCropper1"
+    version="1.0.2"
+    display-name-key="Image Cropper1"
+    description-key="Image cropper that returns base64 and mime type"
+    control-type="standard">
+
+    <property
+      name="ImageBase64"
+      display-name-key="Image Base64"
+      description-key="Cropped image as base64"
+      of-type="SingleLine.Text"
+      usage="output" />
+
+    <property
+      name="ImageMimeType"
+      display-name-key="Image MIME Type"
+      description-key="Mime type of image"
+      of-type="SingleLine.Text"
+      usage="output" />
+
+    <resources>
+      <code path="index.ts" order="1" />
+      <css path="css/ImageCropper.css" order="1" />
+    </resources>
+
+  </control>
+</manifest>

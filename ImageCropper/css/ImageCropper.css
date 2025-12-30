@@ -1,0 +1,29 @@
+.cropper-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.cropper-container-wrapper {
+  width: 90vw;
+  height: 65vh;
+  background: #000;
+  position: relative;
+}
+
+.cropper-container-wrapper img {
+  max-width: none;
+  max-height: none;
+  display: block;
+}
+
+.cropper-modal button {
+  margin-top: 12px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
